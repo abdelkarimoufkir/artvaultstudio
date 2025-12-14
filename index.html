@@ -1,0 +1,1805 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Art Vault Studio - Art That Speaks To Your Soul</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body id="body">
+    <div id="top"></div>
+    <!-- Loading Overlay -->
+    <div id="loading" style="display: none;">
+        <div class="loading-overlay">
+            <div class="loading-content text-center">
+                <div class="spinner-border text-light" role="status" style="width: 3rem; height: 3rem;">
+                    <span class="visually-hidden">Loading...</span>
+                </div>
+                <p class="mt-3 text-light">Please wait...</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Dark/Light Mode Toggle -->
+    <div class="tt-style-switch">
+        <div class="theme-segmented-control">
+            <button class="theme-option" data-theme="light" id="themeLight">
+                <span class="theme-text">Light</span>
+            </button>
+            <button class="theme-option" data-theme="dark" id="themeDark">
+                <span class="theme-text">Dark</span>
+            </button>
+        </div>
+    </div>
+
+    <!-- Header & Navigation -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="container">
+                <div class="nav-brand">
+                    <a href="index.html" class="logo">Art Vault Studio</a>
+                </div>
+                <div class="nav-right">
+                    <div class="main-menu">
+                        <ul class="nav-menu" id="navMenu">
+                            <li><a href="index.html" class="nav-link active">Home</a></li>
+                            <li><a href="about.html" class="nav-link">About Us</a></li>
+                            <li><a href="contact.html" class="nav-link">Contact</a></li>
+                        </ul>
+                    </div>
+                    <div class="hamburger" id="hamburger">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section with Slider -->
+    <section class="hero home1-banner-section">
+        <div class="hero-slider">
+            <div class="hero-slide hero-slide-1 active"></div>
+            <div class="hero-slide hero-slide-2"></div>
+        </div>
+        <div class="banner-wrapper">
+            <div class="container">
+                <div class="hero-row">
+                    <!-- Left Content -->
+                    <div class="hero-content">
+                        <h1 class="hero-title fade-in">Art That Speaks To Your Soul</h1>
+                        <p class="hero-subtitle fade-in">Unlock a world of imagination at <strong>Art Vault Studio</strong>, where creativity finds its true expression.</p>
+                        <p class="hero-description fade-in">Explore our handpicked collection of original artworks — from bold contemporary abstracts to tranquil landscapes — each crafted to inspire emotion, spark curiosity, and transform your space.</p>
+                    </div>
+                    <!-- Right Form -->
+                    <div class="hero-form-wrapper enquery-section">
+                        <div class="brochure-form enquery-form-wrapper">
+                            <h5 class="form-title">Explore Our Exclusive Collection</h5>
+                            <form action="javascript:void(0)" id="frm-1" class="hero-form" novalidate="novalidate">
+                                <div class="form-group">
+                                    <input type="text" name="first_name" placeholder="First Name*" required>
+                                </div>
+                                <div class="form-group">
+                                    <input type="text" name="last_name" placeholder="Last Name*" required>
+                                </div>
+                                <div class="form-group">
+                                    <input type="email" name="email" placeholder="Email*" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="contact">Phone*</label>
+                                    <div class="phone-input-wrapper">
+                                        <div class="country-code-selector">
+                                            <button type="button" class="country-code-btn" id="heroCountryCode">
+                                                <span class="country-flag">🇬🇧</span>
+                                                <span class="country-code">+44</span>
+                                                <span class="dropdown-arrow">▼</span>
+                                            </button>
+                                            <div class="country-code-dropdown" id="heroCountryDropdown">
+                                                <div class="country-option selected" data-code="+44" data-flag="🇬🇧" data-country-code="gb">
+                                                    <span class="country-flag">🇬🇧</span>
+                                                    <span class="country-option-text">United Kingdom</span>
+                                                    <span class="country-option-code">+44</span>
+                                                </div>
+                                                <div class="country-option" data-code="+1" data-flag="🇺🇸" data-country-code="us">
+                                                    <span class="country-flag">🇺🇸</span>
+                                                    <span class="country-option-text">United States</span>
+                                                    <span class="country-option-code">+1</span>
+                                                </div>
+                                                <div class="country-option" data-code="+91" data-flag="🇮🇳" data-country-code="in">
+                                                    <span class="country-flag">🇮🇳</span>
+                                                    <span class="country-option-text">India (भारत)</span>
+                                                    <span class="country-option-code">+91</span>
+                                                </div>
+                                                <div class="country-option" data-code="+93" data-flag="🇦🇫" data-country-code="af">
+                                                    <span class="country-flag">🇦🇫</span>
+                                                    <span class="country-option-text">Afghanistan (‫افغانستان‬‎)</span>
+                                                    <span class="country-option-code">+93</span>
+                                                </div>
+                                                <div class="country-option" data-code="+355" data-flag="🇦🇱" data-country-code="al">
+                                                    <span class="country-flag">🇦🇱</span>
+                                                    <span class="country-option-text">Albania (Shqipëri)</span>
+                                                    <span class="country-option-code">+355</span>
+                                                </div>
+                                                <div class="country-option" data-code="+213" data-flag="🇩🇿" data-country-code="dz">
+                                                    <span class="country-flag">🇩🇿</span>
+                                                    <span class="country-option-text">Algeria (‫الجزائر‬‎)</span>
+                                                    <span class="country-option-code">+213</span>
+                                                </div>
+                                                <div class="country-option" data-code="+1" data-flag="🇦🇸" data-country-code="as">
+                                                    <span class="country-flag">🇦🇸</span>
+                                                    <span class="country-option-text">American Samoa</span>
+                                                    <span class="country-option-code">+1</span>
+                                                </div>
+                                                <div class="country-option" data-code="+376" data-flag="🇦🇩" data-country-code="ad">
+                                                    <span class="country-flag">🇦🇩</span>
+                                                    <span class="country-option-text">Andorra</span>
+                                                    <span class="country-option-code">+376</span>
+                                                </div>
+                                                <div class="country-option" data-code="+244" data-flag="🇦🇴" data-country-code="ao">
+                                                    <span class="country-flag">🇦🇴</span>
+                                                    <span class="country-option-text">Angola</span>
+                                                    <span class="country-option-code">+244</span>
+                                                </div>
+                                                <div class="country-option" data-code="+1" data-flag="🇦🇮" data-country-code="ai">
+                                                    <span class="country-flag">🇦🇮</span>
+                                                    <span class="country-option-text">Anguilla</span>
+                                                    <span class="country-option-code">+1</span>
+                                                </div>
+                                                <div class="country-option" data-code="+1" data-flag="🇦🇬" data-country-code="ag">
+                                                    <span class="country-flag">🇦🇬</span>
+                                                    <span class="country-option-text">Antigua and Barbuda</span>
+                                                    <span class="country-option-code">+1</span>
+                                                </div>
+                                                <div class="country-option" data-code="+54" data-flag="🇦🇷" data-country-code="ar">
+                                                    <span class="country-flag">🇦🇷</span>
+                                                    <span class="country-option-text">Argentina</span>
+                                                    <span class="country-option-code">+54</span>
+                                                </div>
+                                                <div class="country-option" data-code="+374" data-flag="🇦🇲" data-country-code="am">
+                                                    <span class="country-flag">🇦🇲</span>
+                                                    <span class="country-option-text">Armenia (Հայաստան)</span>
+                                                    <span class="country-option-code">+374</span>
+                                                </div>
+                                                <div class="country-option" data-code="+297" data-flag="🇦🇼" data-country-code="aw">
+                                                    <span class="country-flag">🇦🇼</span>
+                                                    <span class="country-option-text">Aruba</span>
+                                                    <span class="country-option-code">+297</span>
+                                                </div>
+                                                <div class="country-option" data-code="+61" data-flag="🇦🇺" data-country-code="au">
+                                                    <span class="country-flag">🇦🇺</span>
+                                                    <span class="country-option-text">Australia</span>
+                                                    <span class="country-option-code">+61</span>
+                                                </div>
+                                                <div class="country-option" data-code="+43" data-flag="🇦🇹" data-country-code="at">
+                                                    <span class="country-flag">🇦🇹</span>
+                                                    <span class="country-option-text">Austria (Österreich)</span>
+                                                    <span class="country-option-code">+43</span>
+                                                </div>
+                                                <div class="country-option" data-code="+994" data-flag="🇦🇿" data-country-code="az">
+                                                    <span class="country-flag">🇦🇿</span>
+                                                    <span class="country-option-text">Azerbaijan (Azərbaycan)</span>
+                                                    <span class="country-option-code">+994</span>
+                                                </div>
+                                                <div class="country-option" data-code="+1" data-flag="🇧🇸" data-country-code="bs">
+                                                    <span class="country-flag">🇧🇸</span>
+                                                    <span class="country-option-text">Bahamas</span>
+                                                    <span class="country-option-code">+1</span>
+                                                </div>
+                                                <div class="country-option" data-code="+973" data-flag="🇧🇭" data-country-code="bh">
+                                                    <span class="country-flag">🇧🇭</span>
+                                                    <span class="country-option-text">Bahrain (‫البحرين‬‎)</span>
+                                                    <span class="country-option-code">+973</span>
+                                                </div>
+                                                <div class="country-option" data-code="+880" data-flag="🇧🇩" data-country-code="bd">
+                                                    <span class="country-flag">🇧🇩</span>
+                                                    <span class="country-option-text">Bangladesh (বাংলাদেশ)</span>
+                                                    <span class="country-option-code">+880</span>
+                                                </div>
+                                                <div class="country-option" data-code="+1" data-flag="🇧🇧" data-country-code="bb">
+                                                    <span class="country-flag">🇧🇧</span>
+                                                    <span class="country-option-text">Barbados</span>
+                                                    <span class="country-option-code">+1</span>
+                                                </div>
+                                                <div class="country-option" data-code="+375" data-flag="🇧🇾" data-country-code="by">
+                                                    <span class="country-flag">🇧🇾</span>
+                                                    <span class="country-option-text">Belarus (Беларусь)</span>
+                                                    <span class="country-option-code">+375</span>
+                                                </div>
+                                                <div class="country-option" data-code="+32" data-flag="🇧🇪" data-country-code="be">
+                                                    <span class="country-flag">🇧🇪</span>
+                                                    <span class="country-option-text">Belgium (België)</span>
+                                                    <span class="country-option-code">+32</span>
+                                                </div>
+                                                <div class="country-option" data-code="+501" data-flag="🇧🇿" data-country-code="bz">
+                                                    <span class="country-flag">🇧🇿</span>
+                                                    <span class="country-option-text">Belize</span>
+                                                    <span class="country-option-code">+501</span>
+                                                </div>
+                                                <div class="country-option" data-code="+229" data-flag="🇧🇯" data-country-code="bj">
+                                                    <span class="country-flag">🇧🇯</span>
+                                                    <span class="country-option-text">Benin (Bénin)</span>
+                                                    <span class="country-option-code">+229</span>
+                                                </div>
+                                                <div class="country-option" data-code="+1" data-flag="🇧🇲" data-country-code="bm">
+                                                    <span class="country-flag">🇧🇲</span>
+                                                    <span class="country-option-text">Bermuda</span>
+                                                    <span class="country-option-code">+1</span>
+                                                </div>
+                                                <div class="country-option" data-code="+975" data-flag="🇧🇹" data-country-code="bt">
+                                                    <span class="country-flag">🇧🇹</span>
+                                                    <span class="country-option-text">Bhutan (འབྲུག)</span>
+                                                    <span class="country-option-code">+975</span>
+                                                </div>
+                                                <div class="country-option" data-code="+591" data-flag="🇧🇴" data-country-code="bo">
+                                                    <span class="country-flag">🇧🇴</span>
+                                                    <span class="country-option-text">Bolivia</span>
+                                                    <span class="country-option-code">+591</span>
+                                                </div>
+                                                <div class="country-option" data-code="+387" data-flag="🇧🇦" data-country-code="ba">
+                                                    <span class="country-flag">🇧🇦</span>
+                                                    <span class="country-option-text">Bosnia and Herzegovina (Босна и Херцеговина)</span>
+                                                    <span class="country-option-code">+387</span>
+                                                </div>
+                                                <div class="country-option" data-code="+267" data-flag="🇧🇼" data-country-code="bw">
+                                                    <span class="country-flag">🇧🇼</span>
+                                                    <span class="country-option-text">Botswana</span>
+                                                    <span class="country-option-code">+267</span>
+                                                </div>
+                                                <div class="country-option" data-code="+55" data-flag="🇧🇷" data-country-code="br">
+                                                    <span class="country-flag">🇧🇷</span>
+                                                    <span class="country-option-text">Brazil (Brasil)</span>
+                                                    <span class="country-option-code">+55</span>
+                                                </div>
+                                                <div class="country-option" data-code="+246" data-flag="🇮🇴" data-country-code="io">
+                                                    <span class="country-flag">🇮🇴</span>
+                                                    <span class="country-option-text">British Indian Ocean Territory</span>
+                                                    <span class="country-option-code">+246</span>
+                                                </div>
+                                                <div class="country-option" data-code="+1" data-flag="🇻🇬" data-country-code="vg">
+                                                    <span class="country-flag">🇻🇬</span>
+                                                    <span class="country-option-text">British Virgin Islands</span>
+                                                    <span class="country-option-code">+1</span>
+                                                </div>
+                                                <div class="country-option" data-code="+673" data-flag="🇧🇳" data-country-code="bn">
+                                                    <span class="country-flag">🇧🇳</span>
+                                                    <span class="country-option-text">Brunei</span>
+                                                    <span class="country-option-code">+673</span>
+                                                </div>
+                                                <div class="country-option" data-code="+359" data-flag="🇧🇬" data-country-code="bg">
+                                                    <span class="country-flag">🇧🇬</span>
+                                                    <span class="country-option-text">Bulgaria (България)</span>
+                                                    <span class="country-option-code">+359</span>
+                                                </div>
+                                                <div class="country-option" data-code="+226" data-flag="🇧🇫" data-country-code="bf">
+                                                    <span class="country-flag">🇧🇫</span>
+                                                    <span class="country-option-text">Burkina Faso</span>
+                                                    <span class="country-option-code">+226</span>
+                                                </div>
+                                                <div class="country-option" data-code="+257" data-flag="🇧🇮" data-country-code="bi">
+                                                    <span class="country-flag">🇧🇮</span>
+                                                    <span class="country-option-text">Burundi (Uburundi)</span>
+                                                    <span class="country-option-code">+257</span>
+                                                </div>
+                                                <div class="country-option" data-code="+855" data-flag="🇰🇭" data-country-code="kh">
+                                                    <span class="country-flag">🇰🇭</span>
+                                                    <span class="country-option-text">Cambodia (កម្ពុជា)</span>
+                                                    <span class="country-option-code">+855</span>
+                                                </div>
+                                                <div class="country-option" data-code="+237" data-flag="🇨🇲" data-country-code="cm">
+                                                    <span class="country-flag">🇨🇲</span>
+                                                    <span class="country-option-text">Cameroon (Cameroun)</span>
+                                                    <span class="country-option-code">+237</span>
+                                                </div>
+                                                <div class="country-option" data-code="+1" data-flag="🇨🇦" data-country-code="ca">
+                                                    <span class="country-flag">🇨🇦</span>
+                                                    <span class="country-option-text">Canada</span>
+                                                    <span class="country-option-code">+1</span>
+                                                </div>
+                                                <div class="country-option" data-code="+238" data-flag="🇨🇻" data-country-code="cv">
+                                                    <span class="country-flag">🇨🇻</span>
+                                                    <span class="country-option-text">Cape Verde (Kabu Verdi)</span>
+                                                    <span class="country-option-code">+238</span>
+                                                </div>
+                                                <div class="country-option" data-code="+599" data-flag="🇧🇶" data-country-code="bq">
+                                                    <span class="country-flag">🇧🇶</span>
+                                                    <span class="country-option-text">Caribbean Netherlands</span>
+                                                    <span class="country-option-code">+599</span>
+                                                </div>
+                                                <div class="country-option" data-code="+1" data-flag="🇰🇾" data-country-code="ky">
+                                                    <span class="country-flag">🇰🇾</span>
+                                                    <span class="country-option-text">Cayman Islands</span>
+                                                    <span class="country-option-code">+1</span>
+                                                </div>
+                                                <div class="country-option" data-code="+236" data-flag="🇨🇫" data-country-code="cf">
+                                                    <span class="country-flag">🇨🇫</span>
+                                                    <span class="country-option-text">Central African Republic (République centrafricaine)</span>
+                                                    <span class="country-option-code">+236</span>
+                                                </div>
+                                                <div class="country-option" data-code="+235" data-flag="🇹🇩" data-country-code="td">
+                                                    <span class="country-flag">🇹🇩</span>
+                                                    <span class="country-option-text">Chad (Tchad)</span>
+                                                    <span class="country-option-code">+235</span>
+                                                </div>
+                                                <div class="country-option" data-code="+56" data-flag="🇨🇱" data-country-code="cl">
+                                                    <span class="country-flag">🇨🇱</span>
+                                                    <span class="country-option-text">Chile</span>
+                                                    <span class="country-option-code">+56</span>
+                                                </div>
+                                                <div class="country-option" data-code="+86" data-flag="🇨🇳" data-country-code="cn">
+                                                    <span class="country-flag">🇨🇳</span>
+                                                    <span class="country-option-text">China (中国)</span>
+                                                    <span class="country-option-code">+86</span>
+                                                </div>
+                                                <div class="country-option" data-code="+61" data-flag="🇨🇽" data-country-code="cx">
+                                                    <span class="country-flag">🇨🇽</span>
+                                                    <span class="country-option-text">Christmas Island</span>
+                                                    <span class="country-option-code">+61</span>
+                                                </div>
+                                                <div class="country-option" data-code="+61" data-flag="🇨🇨" data-country-code="cc">
+                                                    <span class="country-flag">🇨🇨</span>
+                                                    <span class="country-option-text">Cocos (Keeling) Islands</span>
+                                                    <span class="country-option-code">+61</span>
+                                                </div>
+                                                <div class="country-option" data-code="+57" data-flag="🇨🇴" data-country-code="co">
+                                                    <span class="country-flag">🇨🇴</span>
+                                                    <span class="country-option-text">Colombia</span>
+                                                    <span class="country-option-code">+57</span>
+                                                </div>
+                                                <div class="country-option" data-code="+269" data-flag="🇰🇲" data-country-code="km">
+                                                    <span class="country-flag">🇰🇲</span>
+                                                    <span class="country-option-text">Comoros (‫جزر القمر‬‎)</span>
+                                                    <span class="country-option-code">+269</span>
+                                                </div>
+                                                <div class="country-option" data-code="+243" data-flag="🇨🇩" data-country-code="cd">
+                                                    <span class="country-flag">🇨🇩</span>
+                                                    <span class="country-option-text">Congo (DRC) (Jamhuri ya Kidemokrasia ya Kongo)</span>
+                                                    <span class="country-option-code">+243</span>
+                                                </div>
+                                                <div class="country-option" data-code="+242" data-flag="🇨🇬" data-country-code="cg">
+                                                    <span class="country-flag">🇨🇬</span>
+                                                    <span class="country-option-text">Congo (Republic) (Congo-Brazzaville)</span>
+                                                    <span class="country-option-code">+242</span>
+                                                </div>
+                                                <div class="country-option" data-code="+682" data-flag="🇨🇰" data-country-code="ck">
+                                                    <span class="country-flag">🇨🇰</span>
+                                                    <span class="country-option-text">Cook Islands</span>
+                                                    <span class="country-option-code">+682</span>
+                                                </div>
+                                                <div class="country-option" data-code="+506" data-flag="🇨🇷" data-country-code="cr">
+                                                    <span class="country-flag">🇨🇷</span>
+                                                    <span class="country-option-text">Costa Rica</span>
+                                                    <span class="country-option-code">+506</span>
+                                                </div>
+                                                <div class="country-option" data-code="+385" data-flag="🇭🇷" data-country-code="hr">
+                                                    <span class="country-flag">🇭🇷</span>
+                                                    <span class="country-option-text">Croatia (Hrvatska)</span>
+                                                    <span class="country-option-code">+385</span>
+                                                </div>
+                                                <div class="country-option" data-code="+53" data-flag="🇨🇺" data-country-code="cu">
+                                                    <span class="country-flag">🇨🇺</span>
+                                                    <span class="country-option-text">Cuba</span>
+                                                    <span class="country-option-code">+53</span>
+                                                </div>
+                                                <div class="country-option" data-code="+599" data-flag="🇨🇼" data-country-code="cw">
+                                                    <span class="country-flag">🇨🇼</span>
+                                                    <span class="country-option-text">Curaçao</span>
+                                                    <span class="country-option-code">+599</span>
+                                                </div>
+                                                <div class="country-option" data-code="+357" data-flag="🇨🇾" data-country-code="cy">
+                                                    <span class="country-flag">🇨🇾</span>
+                                                    <span class="country-option-text">Cyprus (Κύπρος)</span>
+                                                    <span class="country-option-code">+357</span>
+                                                </div>
+                                                <div class="country-option" data-code="+420" data-flag="🇨🇿" data-country-code="cz">
+                                                    <span class="country-flag">🇨🇿</span>
+                                                    <span class="country-option-text">Czech Republic (Česká republika)</span>
+                                                    <span class="country-option-code">+420</span>
+                                                </div>
+                                                <div class="country-option" data-code="+225" data-flag="🇨🇮" data-country-code="ci">
+                                                    <span class="country-flag">🇨🇮</span>
+                                                    <span class="country-option-text">Côte d'Ivoire</span>
+                                                    <span class="country-option-code">+225</span>
+                                                </div>
+                                                <div class="country-option" data-code="+45" data-flag="🇩🇰" data-country-code="dk">
+                                                    <span class="country-flag">🇩🇰</span>
+                                                    <span class="country-option-text">Denmark (Danmark)</span>
+                                                    <span class="country-option-code">+45</span>
+                                                </div>
+                                                <div class="country-option" data-code="+253" data-flag="🇩🇯" data-country-code="dj">
+                                                    <span class="country-flag">🇩🇯</span>
+                                                    <span class="country-option-text">Djibouti</span>
+                                                    <span class="country-option-code">+253</span>
+                                                </div>
+                                                <div class="country-option" data-code="+1" data-flag="🇩🇲" data-country-code="dm">
+                                                    <span class="country-flag">🇩🇲</span>
+                                                    <span class="country-option-text">Dominica</span>
+                                                    <span class="country-option-code">+1</span>
+                                                </div>
+                                                <div class="country-option" data-code="+1" data-flag="🇩🇴" data-country-code="do">
+                                                    <span class="country-flag">🇩🇴</span>
+                                                    <span class="country-option-text">Dominican Republic (República Dominicana)</span>
+                                                    <span class="country-option-code">+1</span>
+                                                </div>
+                                                <div class="country-option" data-code="+593" data-flag="🇪🇨" data-country-code="ec">
+                                                    <span class="country-flag">🇪🇨</span>
+                                                    <span class="country-option-text">Ecuador</span>
+                                                    <span class="country-option-code">+593</span>
+                                                </div>
+                                                <div class="country-option" data-code="+20" data-flag="🇪🇬" data-country-code="eg">
+                                                    <span class="country-flag">🇪🇬</span>
+                                                    <span class="country-option-text">Egypt (‫مصر‬‎)</span>
+                                                    <span class="country-option-code">+20</span>
+                                                </div>
+                                                <div class="country-option" data-code="+503" data-flag="🇸🇻" data-country-code="sv">
+                                                    <span class="country-flag">🇸🇻</span>
+                                                    <span class="country-option-text">El Salvador</span>
+                                                    <span class="country-option-code">+503</span>
+                                                </div>
+                                                <div class="country-option" data-code="+240" data-flag="🇬🇶" data-country-code="gq">
+                                                    <span class="country-flag">🇬🇶</span>
+                                                    <span class="country-option-text">Equatorial Guinea (Guinea Ecuatorial)</span>
+                                                    <span class="country-option-code">+240</span>
+                                                </div>
+                                                <div class="country-option" data-code="+291" data-flag="🇪🇷" data-country-code="er">
+                                                    <span class="country-flag">🇪🇷</span>
+                                                    <span class="country-option-text">Eritrea</span>
+                                                    <span class="country-option-code">+291</span>
+                                                </div>
+                                                <div class="country-option" data-code="+372" data-flag="🇪🇪" data-country-code="ee">
+                                                    <span class="country-flag">🇪🇪</span>
+                                                    <span class="country-option-text">Estonia (Eesti)</span>
+                                                    <span class="country-option-code">+372</span>
+                                                </div>
+                                                <div class="country-option" data-code="+251" data-flag="🇪🇹" data-country-code="et">
+                                                    <span class="country-flag">🇪🇹</span>
+                                                    <span class="country-option-text">Ethiopia</span>
+                                                    <span class="country-option-code">+251</span>
+                                                </div>
+                                                <div class="country-option" data-code="+500" data-flag="🇫🇰" data-country-code="fk">
+                                                    <span class="country-flag">🇫🇰</span>
+                                                    <span class="country-option-text">Falkland Islands (Islas Malvinas)</span>
+                                                    <span class="country-option-code">+500</span>
+                                                </div>
+                                                <div class="country-option" data-code="+298" data-flag="🇫🇴" data-country-code="fo">
+                                                    <span class="country-flag">🇫🇴</span>
+                                                    <span class="country-option-text">Faroe Islands (Føroyar)</span>
+                                                    <span class="country-option-code">+298</span>
+                                                </div>
+                                                <div class="country-option" data-code="+679" data-flag="🇫🇯" data-country-code="fj">
+                                                    <span class="country-flag">🇫🇯</span>
+                                                    <span class="country-option-text">Fiji</span>
+                                                    <span class="country-option-code">+679</span>
+                                                </div>
+                                                <div class="country-option" data-code="+358" data-flag="🇫🇮" data-country-code="fi">
+                                                    <span class="country-flag">🇫🇮</span>
+                                                    <span class="country-option-text">Finland (Suomi)</span>
+                                                    <span class="country-option-code">+358</span>
+                                                </div>
+                                                <div class="country-option" data-code="+33" data-flag="🇫🇷" data-country-code="fr">
+                                                    <span class="country-flag">🇫🇷</span>
+                                                    <span class="country-option-text">France</span>
+                                                    <span class="country-option-code">+33</span>
+                                                </div>
+                                                <div class="country-option" data-code="+594" data-flag="🇬🇫" data-country-code="gf">
+                                                    <span class="country-flag">🇬🇫</span>
+                                                    <span class="country-option-text">French Guiana (Guyane française)</span>
+                                                    <span class="country-option-code">+594</span>
+                                                </div>
+                                                <div class="country-option" data-code="+689" data-flag="🇵🇫" data-country-code="pf">
+                                                    <span class="country-flag">🇵🇫</span>
+                                                    <span class="country-option-text">French Polynesia (Polynésie française)</span>
+                                                    <span class="country-option-code">+689</span>
+                                                </div>
+                                                <div class="country-option" data-code="+241" data-flag="🇬🇦" data-country-code="ga">
+                                                    <span class="country-flag">🇬🇦</span>
+                                                    <span class="country-option-text">Gabon</span>
+                                                    <span class="country-option-code">+241</span>
+                                                </div>
+                                                <div class="country-option" data-code="+220" data-flag="🇬🇲" data-country-code="gm">
+                                                    <span class="country-flag">🇬🇲</span>
+                                                    <span class="country-option-text">Gambia</span>
+                                                    <span class="country-option-code">+220</span>
+                                                </div>
+                                                <div class="country-option" data-code="+995" data-flag="🇬🇪" data-country-code="ge">
+                                                    <span class="country-flag">🇬🇪</span>
+                                                    <span class="country-option-text">Georgia (საქართველო)</span>
+                                                    <span class="country-option-code">+995</span>
+                                                </div>
+                                                <div class="country-option" data-code="+49" data-flag="🇩🇪" data-country-code="de">
+                                                    <span class="country-flag">🇩🇪</span>
+                                                    <span class="country-option-text">Germany (Deutschland)</span>
+                                                    <span class="country-option-code">+49</span>
+                                                </div>
+                                                <div class="country-option" data-code="+233" data-flag="🇬🇭" data-country-code="gh">
+                                                    <span class="country-flag">🇬🇭</span>
+                                                    <span class="country-option-text">Ghana (Gaana)</span>
+                                                    <span class="country-option-code">+233</span>
+                                                </div>
+                                                <div class="country-option" data-code="+350" data-flag="🇬🇮" data-country-code="gi">
+                                                    <span class="country-flag">🇬🇮</span>
+                                                    <span class="country-option-text">Gibraltar</span>
+                                                    <span class="country-option-code">+350</span>
+                                                </div>
+                                                <div class="country-option" data-code="+30" data-flag="🇬🇷" data-country-code="gr">
+                                                    <span class="country-flag">🇬🇷</span>
+                                                    <span class="country-option-text">Greece (Ελλάδα)</span>
+                                                    <span class="country-option-code">+30</span>
+                                                </div>
+                                                <div class="country-option" data-code="+299" data-flag="🇬🇱" data-country-code="gl">
+                                                    <span class="country-flag">🇬🇱</span>
+                                                    <span class="country-option-text">Greenland (Kalaallit Nunaat)</span>
+                                                    <span class="country-option-code">+299</span>
+                                                </div>
+                                                <div class="country-option" data-code="+1" data-flag="🇬🇩" data-country-code="gd">
+                                                    <span class="country-flag">🇬🇩</span>
+                                                    <span class="country-option-text">Grenada</span>
+                                                    <span class="country-option-code">+1</span>
+                                                </div>
+                                                <div class="country-option" data-code="+590" data-flag="🇬🇵" data-country-code="gp">
+                                                    <span class="country-flag">🇬🇵</span>
+                                                    <span class="country-option-text">Guadeloupe</span>
+                                                    <span class="country-option-code">+590</span>
+                                                </div>
+                                                <div class="country-option" data-code="+1" data-flag="🇬🇺" data-country-code="gu">
+                                                    <span class="country-flag">🇬🇺</span>
+                                                    <span class="country-option-text">Guam</span>
+                                                    <span class="country-option-code">+1</span>
+                                                </div>
+                                                <div class="country-option" data-code="+502" data-flag="🇬🇹" data-country-code="gt">
+                                                    <span class="country-flag">🇬🇹</span>
+                                                    <span class="country-option-text">Guatemala</span>
+                                                    <span class="country-option-code">+502</span>
+                                                </div>
+                                                <div class="country-option" data-code="+44" data-flag="🇬🇬" data-country-code="gg">
+                                                    <span class="country-flag">🇬🇬</span>
+                                                    <span class="country-option-text">Guernsey</span>
+                                                    <span class="country-option-code">+44</span>
+                                                </div>
+                                                <div class="country-option" data-code="+224" data-flag="🇬🇳" data-country-code="gn">
+                                                    <span class="country-flag">🇬🇳</span>
+                                                    <span class="country-option-text">Guinea (Guinée)</span>
+                                                    <span class="country-option-code">+224</span>
+                                                </div>
+                                                <div class="country-option" data-code="+245" data-flag="🇬🇼" data-country-code="gw">
+                                                    <span class="country-flag">🇬🇼</span>
+                                                    <span class="country-option-text">Guinea-Bissau (Guiné Bissau)</span>
+                                                    <span class="country-option-code">+245</span>
+                                                </div>
+                                                <div class="country-option" data-code="+592" data-flag="🇬🇾" data-country-code="gy">
+                                                    <span class="country-flag">🇬🇾</span>
+                                                    <span class="country-option-text">Guyana</span>
+                                                    <span class="country-option-code">+592</span>
+                                                </div>
+                                                <div class="country-option" data-code="+509" data-flag="🇭🇹" data-country-code="ht">
+                                                    <span class="country-flag">🇭🇹</span>
+                                                    <span class="country-option-text">Haiti</span>
+                                                    <span class="country-option-code">+509</span>
+                                                </div>
+                                                <div class="country-option" data-code="+504" data-flag="🇭🇳" data-country-code="hn">
+                                                    <span class="country-flag">🇭🇳</span>
+                                                    <span class="country-option-text">Honduras</span>
+                                                    <span class="country-option-code">+504</span>
+                                                </div>
+                                                <div class="country-option" data-code="+852" data-flag="🇭🇰" data-country-code="hk">
+                                                    <span class="country-flag">🇭🇰</span>
+                                                    <span class="country-option-text">Hong Kong (香港)</span>
+                                                    <span class="country-option-code">+852</span>
+                                                </div>
+                                                <div class="country-option" data-code="+36" data-flag="🇭🇺" data-country-code="hu">
+                                                    <span class="country-flag">🇭🇺</span>
+                                                    <span class="country-option-text">Hungary (Magyarország)</span>
+                                                    <span class="country-option-code">+36</span>
+                                                </div>
+                                                <div class="country-option" data-code="+354" data-flag="🇮🇸" data-country-code="is">
+                                                    <span class="country-flag">🇮🇸</span>
+                                                    <span class="country-option-text">Iceland (Ísland)</span>
+                                                    <span class="country-option-code">+354</span>
+                                                </div>
+                                                <div class="country-option" data-code="+62" data-flag="🇮🇩" data-country-code="id">
+                                                    <span class="country-flag">🇮🇩</span>
+                                                    <span class="country-option-text">Indonesia</span>
+                                                    <span class="country-option-code">+62</span>
+                                                </div>
+                                                <div class="country-option" data-code="+98" data-flag="🇮🇷" data-country-code="ir">
+                                                    <span class="country-flag">🇮🇷</span>
+                                                    <span class="country-option-text">Iran (‫ایران‬‎)</span>
+                                                    <span class="country-option-code">+98</span>
+                                                </div>
+                                                <div class="country-option" data-code="+964" data-flag="🇮🇶" data-country-code="iq">
+                                                    <span class="country-flag">🇮🇶</span>
+                                                    <span class="country-option-text">Iraq (‫العراق‬‎)</span>
+                                                    <span class="country-option-code">+964</span>
+                                                </div>
+                                                <div class="country-option" data-code="+353" data-flag="🇮🇪" data-country-code="ie">
+                                                    <span class="country-flag">🇮🇪</span>
+                                                    <span class="country-option-text">Ireland</span>
+                                                    <span class="country-option-code">+353</span>
+                                                </div>
+                                                <div class="country-option" data-code="+44" data-flag="🇮🇲" data-country-code="im">
+                                                    <span class="country-flag">🇮🇲</span>
+                                                    <span class="country-option-text">Isle of Man</span>
+                                                    <span class="country-option-code">+44</span>
+                                                </div>
+                                                <div class="country-option" data-code="+972" data-flag="🇮🇱" data-country-code="il">
+                                                    <span class="country-flag">🇮🇱</span>
+                                                    <span class="country-option-text">Israel (‫ישראל‬‎)</span>
+                                                    <span class="country-option-code">+972</span>
+                                                </div>
+                                                <div class="country-option" data-code="+39" data-flag="🇮🇹" data-country-code="it">
+                                                    <span class="country-flag">🇮🇹</span>
+                                                    <span class="country-option-text">Italy (Italia)</span>
+                                                    <span class="country-option-code">+39</span>
+                                                </div>
+                                                <div class="country-option" data-code="+1" data-flag="🇯🇲" data-country-code="jm">
+                                                    <span class="country-flag">🇯🇲</span>
+                                                    <span class="country-option-text">Jamaica</span>
+                                                    <span class="country-option-code">+1</span>
+                                                </div>
+                                                <div class="country-option" data-code="+81" data-flag="🇯🇵" data-country-code="jp">
+                                                    <span class="country-flag">🇯🇵</span>
+                                                    <span class="country-option-text">Japan (日本)</span>
+                                                    <span class="country-option-code">+81</span>
+                                                </div>
+                                                <div class="country-option" data-code="+44" data-flag="🇯🇪" data-country-code="je">
+                                                    <span class="country-flag">🇯🇪</span>
+                                                    <span class="country-option-text">Jersey</span>
+                                                    <span class="country-option-code">+44</span>
+                                                </div>
+                                                <div class="country-option" data-code="+962" data-flag="🇯🇴" data-country-code="jo">
+                                                    <span class="country-flag">🇯🇴</span>
+                                                    <span class="country-option-text">Jordan (‫الأردن‬‎)</span>
+                                                    <span class="country-option-code">+962</span>
+                                                </div>
+                                                <div class="country-option" data-code="+7" data-flag="🇰🇿" data-country-code="kz">
+                                                    <span class="country-flag">🇰🇿</span>
+                                                    <span class="country-option-text">Kazakhstan (Казахстан)</span>
+                                                    <span class="country-option-code">+7</span>
+                                                </div>
+                                                <div class="country-option" data-code="+254" data-flag="🇰🇪" data-country-code="ke">
+                                                    <span class="country-flag">🇰🇪</span>
+                                                    <span class="country-option-text">Kenya</span>
+                                                    <span class="country-option-code">+254</span>
+                                                </div>
+                                                <div class="country-option" data-code="+686" data-flag="🇰🇮" data-country-code="ki">
+                                                    <span class="country-flag">🇰🇮</span>
+                                                    <span class="country-option-text">Kiribati</span>
+                                                    <span class="country-option-code">+686</span>
+                                                </div>
+                                                <div class="country-option" data-code="+383" data-flag="🇽🇰" data-country-code="xk">
+                                                    <span class="country-flag">🇽🇰</span>
+                                                    <span class="country-option-text">Kosovo</span>
+                                                    <span class="country-option-code">+383</span>
+                                                </div>
+                                                <div class="country-option" data-code="+965" data-flag="🇰🇼" data-country-code="kw">
+                                                    <span class="country-flag">🇰🇼</span>
+                                                    <span class="country-option-text">Kuwait (‫الكويت‬‎)</span>
+                                                    <span class="country-option-code">+965</span>
+                                                </div>
+                                                <div class="country-option" data-code="+996" data-flag="🇰🇬" data-country-code="kg">
+                                                    <span class="country-flag">🇰🇬</span>
+                                                    <span class="country-option-text">Kyrgyzstan (Кыргызстан)</span>
+                                                    <span class="country-option-code">+996</span>
+                                                </div>
+                                                <div class="country-option" data-code="+856" data-flag="🇱🇦" data-country-code="la">
+                                                    <span class="country-flag">🇱🇦</span>
+                                                    <span class="country-option-text">Laos (ລາວ)</span>
+                                                    <span class="country-option-code">+856</span>
+                                                </div>
+                                                <div class="country-option" data-code="+371" data-flag="🇱🇻" data-country-code="lv">
+                                                    <span class="country-flag">🇱🇻</span>
+                                                    <span class="country-option-text">Latvia (Latvija)</span>
+                                                    <span class="country-option-code">+371</span>
+                                                </div>
+                                                <div class="country-option" data-code="+961" data-flag="🇱🇧" data-country-code="lb">
+                                                    <span class="country-flag">🇱🇧</span>
+                                                    <span class="country-option-text">Lebanon (‫لبنان‬‎)</span>
+                                                    <span class="country-option-code">+961</span>
+                                                </div>
+                                                <div class="country-option" data-code="+266" data-flag="🇱🇸" data-country-code="ls">
+                                                    <span class="country-flag">🇱🇸</span>
+                                                    <span class="country-option-text">Lesotho</span>
+                                                    <span class="country-option-code">+266</span>
+                                                </div>
+                                                <div class="country-option" data-code="+231" data-flag="🇱🇷" data-country-code="lr">
+                                                    <span class="country-flag">🇱🇷</span>
+                                                    <span class="country-option-text">Liberia</span>
+                                                    <span class="country-option-code">+231</span>
+                                                </div>
+                                                <div class="country-option" data-code="+218" data-flag="🇱🇾" data-country-code="ly">
+                                                    <span class="country-flag">🇱🇾</span>
+                                                    <span class="country-option-text">Libya (‫ليبيا‬‎)</span>
+                                                    <span class="country-option-code">+218</span>
+                                                </div>
+                                                <div class="country-option" data-code="+423" data-flag="🇱🇮" data-country-code="li">
+                                                    <span class="country-flag">🇱🇮</span>
+                                                    <span class="country-option-text">Liechtenstein</span>
+                                                    <span class="country-option-code">+423</span>
+                                                </div>
+                                                <div class="country-option" data-code="+370" data-flag="🇱🇹" data-country-code="lt">
+                                                    <span class="country-flag">🇱🇹</span>
+                                                    <span class="country-option-text">Lithuania (Lietuva)</span>
+                                                    <span class="country-option-code">+370</span>
+                                                </div>
+                                                <div class="country-option" data-code="+352" data-flag="🇱🇺" data-country-code="lu">
+                                                    <span class="country-flag">🇱🇺</span>
+                                                    <span class="country-option-text">Luxembourg</span>
+                                                    <span class="country-option-code">+352</span>
+                                                </div>
+                                                <div class="country-option" data-code="+853" data-flag="🇲🇴" data-country-code="mo">
+                                                    <span class="country-flag">🇲🇴</span>
+                                                    <span class="country-option-text">Macau (澳門)</span>
+                                                    <span class="country-option-code">+853</span>
+                                                </div>
+                                                <div class="country-option" data-code="+389" data-flag="🇲🇰" data-country-code="mk">
+                                                    <span class="country-flag">🇲🇰</span>
+                                                    <span class="country-option-text">Macedonia (FYROM) (Македонија)</span>
+                                                    <span class="country-option-code">+389</span>
+                                                </div>
+                                                <div class="country-option" data-code="+261" data-flag="🇲🇬" data-country-code="mg">
+                                                    <span class="country-flag">🇲🇬</span>
+                                                    <span class="country-option-text">Madagascar (Madagasikara)</span>
+                                                    <span class="country-option-code">+261</span>
+                                                </div>
+                                                <div class="country-option" data-code="+265" data-flag="🇲🇼" data-country-code="mw">
+                                                    <span class="country-flag">🇲🇼</span>
+                                                    <span class="country-option-text">Malawi</span>
+                                                    <span class="country-option-code">+265</span>
+                                                </div>
+                                                <div class="country-option" data-code="+60" data-flag="🇲🇾" data-country-code="my">
+                                                    <span class="country-flag">🇲🇾</span>
+                                                    <span class="country-option-text">Malaysia</span>
+                                                    <span class="country-option-code">+60</span>
+                                                </div>
+                                                <div class="country-option" data-code="+960" data-flag="🇲🇻" data-country-code="mv">
+                                                    <span class="country-flag">🇲🇻</span>
+                                                    <span class="country-option-text">Maldives</span>
+                                                    <span class="country-option-code">+960</span>
+                                                </div>
+                                                <div class="country-option" data-code="+223" data-flag="🇲🇱" data-country-code="ml">
+                                                    <span class="country-flag">🇲🇱</span>
+                                                    <span class="country-option-text">Mali</span>
+                                                    <span class="country-option-code">+223</span>
+                                                </div>
+                                                <div class="country-option" data-code="+356" data-flag="🇲🇹" data-country-code="mt">
+                                                    <span class="country-flag">🇲🇹</span>
+                                                    <span class="country-option-text">Malta</span>
+                                                    <span class="country-option-code">+356</span>
+                                                </div>
+                                                <div class="country-option" data-code="+692" data-flag="🇲🇭" data-country-code="mh">
+                                                    <span class="country-flag">🇲🇭</span>
+                                                    <span class="country-option-text">Marshall Islands</span>
+                                                    <span class="country-option-code">+692</span>
+                                                </div>
+                                                <div class="country-option" data-code="+596" data-flag="🇲🇶" data-country-code="mq">
+                                                    <span class="country-flag">🇲🇶</span>
+                                                    <span class="country-option-text">Martinique</span>
+                                                    <span class="country-option-code">+596</span>
+                                                </div>
+                                                <div class="country-option" data-code="+222" data-flag="🇲🇷" data-country-code="mr">
+                                                    <span class="country-flag">🇲🇷</span>
+                                                    <span class="country-option-text">Mauritania (‫موريتانيا‬‎)</span>
+                                                    <span class="country-option-code">+222</span>
+                                                </div>
+                                                <div class="country-option" data-code="+230" data-flag="🇲🇺" data-country-code="mu">
+                                                    <span class="country-flag">🇲🇺</span>
+                                                    <span class="country-option-text">Mauritius (Moris)</span>
+                                                    <span class="country-option-code">+230</span>
+                                                </div>
+                                                <div class="country-option" data-code="+262" data-flag="🇾🇹" data-country-code="yt">
+                                                    <span class="country-flag">🇾🇹</span>
+                                                    <span class="country-option-text">Mayotte</span>
+                                                    <span class="country-option-code">+262</span>
+                                                </div>
+                                                <div class="country-option" data-code="+52" data-flag="🇲🇽" data-country-code="mx">
+                                                    <span class="country-flag">🇲🇽</span>
+                                                    <span class="country-option-text">Mexico (México)</span>
+                                                    <span class="country-option-code">+52</span>
+                                                </div>
+                                                <div class="country-option" data-code="+691" data-flag="🇫🇲" data-country-code="fm">
+                                                    <span class="country-flag">🇫🇲</span>
+                                                    <span class="country-option-text">Micronesia</span>
+                                                    <span class="country-option-code">+691</span>
+                                                </div>
+                                                <div class="country-option" data-code="+373" data-flag="🇲🇩" data-country-code="md">
+                                                    <span class="country-flag">🇲🇩</span>
+                                                    <span class="country-option-text">Moldova (Republica Moldova)</span>
+                                                    <span class="country-option-code">+373</span>
+                                                </div>
+                                                <div class="country-option" data-code="+377" data-flag="🇲🇨" data-country-code="mc">
+                                                    <span class="country-flag">🇲🇨</span>
+                                                    <span class="country-option-text">Monaco</span>
+                                                    <span class="country-option-code">+377</span>
+                                                </div>
+                                                <div class="country-option" data-code="+976" data-flag="🇲🇳" data-country-code="mn">
+                                                    <span class="country-flag">🇲🇳</span>
+                                                    <span class="country-option-text">Mongolia (Монгол)</span>
+                                                    <span class="country-option-code">+976</span>
+                                                </div>
+                                                <div class="country-option" data-code="+382" data-flag="🇲🇪" data-country-code="me">
+                                                    <span class="country-flag">🇲🇪</span>
+                                                    <span class="country-option-text">Montenegro (Crna Gora)</span>
+                                                    <span class="country-option-code">+382</span>
+                                                </div>
+                                                <div class="country-option" data-code="+1" data-flag="🇲🇸" data-country-code="ms">
+                                                    <span class="country-flag">🇲🇸</span>
+                                                    <span class="country-option-text">Montserrat</span>
+                                                    <span class="country-option-code">+1</span>
+                                                </div>
+                                                <div class="country-option" data-code="+212" data-flag="🇲🇦" data-country-code="ma">
+                                                    <span class="country-flag">🇲🇦</span>
+                                                    <span class="country-option-text">Morocco (‫المغرب‬‎)</span>
+                                                    <span class="country-option-code">+212</span>
+                                                </div>
+                                                <div class="country-option" data-code="+258" data-flag="🇲🇿" data-country-code="mz">
+                                                    <span class="country-flag">🇲🇿</span>
+                                                    <span class="country-option-text">Mozambique (Moçambique)</span>
+                                                    <span class="country-option-code">+258</span>
+                                                </div>
+                                                <div class="country-option" data-code="+95" data-flag="🇲🇲" data-country-code="mm">
+                                                    <span class="country-flag">🇲🇲</span>
+                                                    <span class="country-option-text">Myanmar (Burma) (မြန်မာ)</span>
+                                                    <span class="country-option-code">+95</span>
+                                                </div>
+                                                <div class="country-option" data-code="+264" data-flag="🇳🇦" data-country-code="na">
+                                                    <span class="country-flag">🇳🇦</span>
+                                                    <span class="country-option-text">Namibia (Namibië)</span>
+                                                    <span class="country-option-code">+264</span>
+                                                </div>
+                                                <div class="country-option" data-code="+674" data-flag="🇳🇷" data-country-code="nr">
+                                                    <span class="country-flag">🇳🇷</span>
+                                                    <span class="country-option-text">Nauru</span>
+                                                    <span class="country-option-code">+674</span>
+                                                </div>
+                                                <div class="country-option" data-code="+977" data-flag="🇳🇵" data-country-code="np">
+                                                    <span class="country-flag">🇳🇵</span>
+                                                    <span class="country-option-text">Nepal (नेपाल)</span>
+                                                    <span class="country-option-code">+977</span>
+                                                </div>
+                                                <div class="country-option" data-code="+31" data-flag="🇳🇱" data-country-code="nl">
+                                                    <span class="country-flag">🇳🇱</span>
+                                                    <span class="country-option-text">Netherlands (Nederland)</span>
+                                                    <span class="country-option-code">+31</span>
+                                                </div>
+                                                <div class="country-option" data-code="+687" data-flag="🇳🇨" data-country-code="nc">
+                                                    <span class="country-flag">🇳🇨</span>
+                                                    <span class="country-option-text">New Caledonia (Nouvelle-Calédonie)</span>
+                                                    <span class="country-option-code">+687</span>
+                                                </div>
+                                                <div class="country-option" data-code="+64" data-flag="🇳🇿" data-country-code="nz">
+                                                    <span class="country-flag">🇳🇿</span>
+                                                    <span class="country-option-text">New Zealand</span>
+                                                    <span class="country-option-code">+64</span>
+                                                </div>
+                                                <div class="country-option" data-code="+505" data-flag="🇳🇮" data-country-code="ni">
+                                                    <span class="country-flag">🇳🇮</span>
+                                                    <span class="country-option-text">Nicaragua</span>
+                                                    <span class="country-option-code">+505</span>
+                                                </div>
+                                                <div class="country-option" data-code="+227" data-flag="🇳🇪" data-country-code="ne">
+                                                    <span class="country-flag">🇳🇪</span>
+                                                    <span class="country-option-text">Niger (Nijar)</span>
+                                                    <span class="country-option-code">+227</span>
+                                                </div>
+                                                <div class="country-option" data-code="+234" data-flag="🇳🇬" data-country-code="ng">
+                                                    <span class="country-flag">🇳🇬</span>
+                                                    <span class="country-option-text">Nigeria</span>
+                                                    <span class="country-option-code">+234</span>
+                                                </div>
+                                                <div class="country-option" data-code="+683" data-flag="🇳🇺" data-country-code="nu">
+                                                    <span class="country-flag">🇳🇺</span>
+                                                    <span class="country-option-text">Niue</span>
+                                                    <span class="country-option-code">+683</span>
+                                                </div>
+                                                <div class="country-option" data-code="+672" data-flag="🇳🇫" data-country-code="nf">
+                                                    <span class="country-flag">🇳🇫</span>
+                                                    <span class="country-option-text">Norfolk Island</span>
+                                                    <span class="country-option-code">+672</span>
+                                                </div>
+                                                <div class="country-option" data-code="+850" data-flag="🇰🇵" data-country-code="kp">
+                                                    <span class="country-flag">🇰🇵</span>
+                                                    <span class="country-option-text">North Korea (조선 민주주의 인민 공화국)</span>
+                                                    <span class="country-option-code">+850</span>
+                                                </div>
+                                                <div class="country-option" data-code="+1" data-flag="🇲🇵" data-country-code="mp">
+                                                    <span class="country-flag">🇲🇵</span>
+                                                    <span class="country-option-text">Northern Mariana Islands</span>
+                                                    <span class="country-option-code">+1</span>
+                                                </div>
+                                                <div class="country-option" data-code="+47" data-flag="🇳🇴" data-country-code="no">
+                                                    <span class="country-flag">🇳🇴</span>
+                                                    <span class="country-option-text">Norway (Norge)</span>
+                                                    <span class="country-option-code">+47</span>
+                                                </div>
+                                                <div class="country-option" data-code="+968" data-flag="🇴🇲" data-country-code="om">
+                                                    <span class="country-flag">🇴🇲</span>
+                                                    <span class="country-option-text">Oman (‫عُمان‬‎)</span>
+                                                    <span class="country-option-code">+968</span>
+                                                </div>
+                                                <div class="country-option" data-code="+92" data-flag="🇵🇰" data-country-code="pk">
+                                                    <span class="country-flag">🇵🇰</span>
+                                                    <span class="country-option-text">Pakistan (‫پاکستان‬‎)</span>
+                                                    <span class="country-option-code">+92</span>
+                                                </div>
+                                                <div class="country-option" data-code="+680" data-flag="🇵🇼" data-country-code="pw">
+                                                    <span class="country-flag">🇵🇼</span>
+                                                    <span class="country-option-text">Palau</span>
+                                                    <span class="country-option-code">+680</span>
+                                                </div>
+                                                <div class="country-option" data-code="+970" data-flag="🇵🇸" data-country-code="ps">
+                                                    <span class="country-flag">🇵🇸</span>
+                                                    <span class="country-option-text">Palestine (‫فلسطين‬‎)</span>
+                                                    <span class="country-option-code">+970</span>
+                                                </div>
+                                                <div class="country-option" data-code="+507" data-flag="🇵🇦" data-country-code="pa">
+                                                    <span class="country-flag">🇵🇦</span>
+                                                    <span class="country-option-text">Panama (Panamá)</span>
+                                                    <span class="country-option-code">+507</span>
+                                                </div>
+                                                <div class="country-option" data-code="+675" data-flag="🇵🇬" data-country-code="pg">
+                                                    <span class="country-flag">🇵🇬</span>
+                                                    <span class="country-option-text">Papua New Guinea</span>
+                                                    <span class="country-option-code">+675</span>
+                                                </div>
+                                                <div class="country-option" data-code="+595" data-flag="🇵🇾" data-country-code="py">
+                                                    <span class="country-flag">🇵🇾</span>
+                                                    <span class="country-option-text">Paraguay</span>
+                                                    <span class="country-option-code">+595</span>
+                                                </div>
+                                                <div class="country-option" data-code="+51" data-flag="🇵🇪" data-country-code="pe">
+                                                    <span class="country-flag">🇵🇪</span>
+                                                    <span class="country-option-text">Peru (Perú)</span>
+                                                    <span class="country-option-code">+51</span>
+                                                </div>
+                                                <div class="country-option" data-code="+63" data-flag="🇵🇭" data-country-code="ph">
+                                                    <span class="country-flag">🇵🇭</span>
+                                                    <span class="country-option-text">Philippines</span>
+                                                    <span class="country-option-code">+63</span>
+                                                </div>
+                                                <div class="country-option" data-code="+48" data-flag="🇵🇱" data-country-code="pl">
+                                                    <span class="country-flag">🇵🇱</span>
+                                                    <span class="country-option-text">Poland (Polska)</span>
+                                                    <span class="country-option-code">+48</span>
+                                                </div>
+                                                <div class="country-option" data-code="+351" data-flag="🇵🇹" data-country-code="pt">
+                                                    <span class="country-flag">🇵🇹</span>
+                                                    <span class="country-option-text">Portugal</span>
+                                                    <span class="country-option-code">+351</span>
+                                                </div>
+                                                <div class="country-option" data-code="+1" data-flag="🇵🇷" data-country-code="pr">
+                                                    <span class="country-flag">🇵🇷</span>
+                                                    <span class="country-option-text">Puerto Rico</span>
+                                                    <span class="country-option-code">+1</span>
+                                                </div>
+                                                <div class="country-option" data-code="+974" data-flag="🇶🇦" data-country-code="qa">
+                                                    <span class="country-flag">🇶🇦</span>
+                                                    <span class="country-option-text">Qatar (‫قطر‬‎)</span>
+                                                    <span class="country-option-code">+974</span>
+                                                </div>
+                                                <div class="country-option" data-code="+40" data-flag="🇷🇴" data-country-code="ro">
+                                                    <span class="country-flag">🇷🇴</span>
+                                                    <span class="country-option-text">Romania (România)</span>
+                                                    <span class="country-option-code">+40</span>
+                                                </div>
+                                                <div class="country-option" data-code="+7" data-flag="🇷🇺" data-country-code="ru">
+                                                    <span class="country-flag">🇷🇺</span>
+                                                    <span class="country-option-text">Russia (Россия)</span>
+                                                    <span class="country-option-code">+7</span>
+                                                </div>
+                                                <div class="country-option" data-code="+250" data-flag="🇷🇼" data-country-code="rw">
+                                                    <span class="country-flag">🇷🇼</span>
+                                                    <span class="country-option-text">Rwanda</span>
+                                                    <span class="country-option-code">+250</span>
+                                                </div>
+                                                <div class="country-option" data-code="+262" data-flag="🇷🇪" data-country-code="re">
+                                                    <span class="country-flag">🇷🇪</span>
+                                                    <span class="country-option-text">Réunion (La Réunion)</span>
+                                                    <span class="country-option-code">+262</span>
+                                                </div>
+                                                <div class="country-option" data-code="+590" data-flag="🇧🇱" data-country-code="bl">
+                                                    <span class="country-flag">🇧🇱</span>
+                                                    <span class="country-option-text">Saint Barthélemy</span>
+                                                    <span class="country-option-code">+590</span>
+                                                </div>
+                                                <div class="country-option" data-code="+290" data-flag="🇸🇭" data-country-code="sh">
+                                                    <span class="country-flag">🇸🇭</span>
+                                                    <span class="country-option-text">Saint Helena</span>
+                                                    <span class="country-option-code">+290</span>
+                                                </div>
+                                                <div class="country-option" data-code="+1" data-flag="🇰🇳" data-country-code="kn">
+                                                    <span class="country-flag">🇰🇳</span>
+                                                    <span class="country-option-text">Saint Kitts and Nevis</span>
+                                                    <span class="country-option-code">+1</span>
+                                                </div>
+                                                <div class="country-option" data-code="+1" data-flag="🇱🇨" data-country-code="lc">
+                                                    <span class="country-flag">🇱🇨</span>
+                                                    <span class="country-option-text">Saint Lucia</span>
+                                                    <span class="country-option-code">+1</span>
+                                                </div>
+                                                <div class="country-option" data-code="+590" data-flag="🇲🇫" data-country-code="mf">
+                                                    <span class="country-flag">🇲🇫</span>
+                                                    <span class="country-option-text">Saint Martin (Saint-Martin (partie française))</span>
+                                                    <span class="country-option-code">+590</span>
+                                                </div>
+                                                <div class="country-option" data-code="+508" data-flag="🇵🇲" data-country-code="pm">
+                                                    <span class="country-flag">🇵🇲</span>
+                                                    <span class="country-option-text">Saint Pierre and Miquelon (Saint-Pierre-et-Miquelon)</span>
+                                                    <span class="country-option-code">+508</span>
+                                                </div>
+                                                <div class="country-option" data-code="+1" data-flag="🇻🇨" data-country-code="vc">
+                                                    <span class="country-flag">🇻🇨</span>
+                                                    <span class="country-option-text">Saint Vincent and the Grenadines</span>
+                                                    <span class="country-option-code">+1</span>
+                                                </div>
+                                                <div class="country-option" data-code="+685" data-flag="🇼🇸" data-country-code="ws">
+                                                    <span class="country-flag">🇼🇸</span>
+                                                    <span class="country-option-text">Samoa</span>
+                                                    <span class="country-option-code">+685</span>
+                                                </div>
+                                                <div class="country-option" data-code="+378" data-flag="🇸🇲" data-country-code="sm">
+                                                    <span class="country-flag">🇸🇲</span>
+                                                    <span class="country-option-text">San Marino</span>
+                                                    <span class="country-option-code">+378</span>
+                                                </div>
+                                                <div class="country-option" data-code="+966" data-flag="🇸🇦" data-country-code="sa">
+                                                    <span class="country-flag">🇸🇦</span>
+                                                    <span class="country-option-text">Saudi Arabia (‫المملكة العربية السعودية‬‎)</span>
+                                                    <span class="country-option-code">+966</span>
+                                                </div>
+                                                <div class="country-option" data-code="+221" data-flag="🇸🇳" data-country-code="sn">
+                                                    <span class="country-flag">🇸🇳</span>
+                                                    <span class="country-option-text">Senegal (Sénégal)</span>
+                                                    <span class="country-option-code">+221</span>
+                                                </div>
+                                                <div class="country-option" data-code="+381" data-flag="🇷🇸" data-country-code="rs">
+                                                    <span class="country-flag">🇷🇸</span>
+                                                    <span class="country-option-text">Serbia (Србија)</span>
+                                                    <span class="country-option-code">+381</span>
+                                                </div>
+                                                <div class="country-option" data-code="+248" data-flag="🇸🇨" data-country-code="sc">
+                                                    <span class="country-flag">🇸🇨</span>
+                                                    <span class="country-option-text">Seychelles</span>
+                                                    <span class="country-option-code">+248</span>
+                                                </div>
+                                                <div class="country-option" data-code="+232" data-flag="🇸🇱" data-country-code="sl">
+                                                    <span class="country-flag">🇸🇱</span>
+                                                    <span class="country-option-text">Sierra Leone</span>
+                                                    <span class="country-option-code">+232</span>
+                                                </div>
+                                                <div class="country-option" data-code="+65" data-flag="🇸🇬" data-country-code="sg">
+                                                    <span class="country-flag">🇸🇬</span>
+                                                    <span class="country-option-text">Singapore</span>
+                                                    <span class="country-option-code">+65</span>
+                                                </div>
+                                                <div class="country-option" data-code="+1" data-flag="🇸🇽" data-country-code="sx">
+                                                    <span class="country-flag">🇸🇽</span>
+                                                    <span class="country-option-text">Sint Maarten</span>
+                                                    <span class="country-option-code">+1</span>
+                                                </div>
+                                                <div class="country-option" data-code="+421" data-flag="🇸🇰" data-country-code="sk">
+                                                    <span class="country-flag">🇸🇰</span>
+                                                    <span class="country-option-text">Slovakia (Slovensko)</span>
+                                                    <span class="country-option-code">+421</span>
+                                                </div>
+                                                <div class="country-option" data-code="+386" data-flag="🇸🇮" data-country-code="si">
+                                                    <span class="country-flag">🇸🇮</span>
+                                                    <span class="country-option-text">Slovenia (Slovenija)</span>
+                                                    <span class="country-option-code">+386</span>
+                                                </div>
+                                                <div class="country-option" data-code="+677" data-flag="🇸🇧" data-country-code="sb">
+                                                    <span class="country-flag">🇸🇧</span>
+                                                    <span class="country-option-text">Solomon Islands</span>
+                                                    <span class="country-option-code">+677</span>
+                                                </div>
+                                                <div class="country-option" data-code="+252" data-flag="🇸🇴" data-country-code="so">
+                                                    <span class="country-flag">🇸🇴</span>
+                                                    <span class="country-option-text">Somalia (Soomaaliya)</span>
+                                                    <span class="country-option-code">+252</span>
+                                                </div>
+                                                <div class="country-option" data-code="+27" data-flag="🇿🇦" data-country-code="za">
+                                                    <span class="country-flag">🇿🇦</span>
+                                                    <span class="country-option-text">South Africa</span>
+                                                    <span class="country-option-code">+27</span>
+                                                </div>
+                                                <div class="country-option" data-code="+82" data-flag="🇰🇷" data-country-code="kr">
+                                                    <span class="country-flag">🇰🇷</span>
+                                                    <span class="country-option-text">South Korea (대한민국)</span>
+                                                    <span class="country-option-code">+82</span>
+                                                </div>
+                                                <div class="country-option" data-code="+211" data-flag="🇸🇸" data-country-code="ss">
+                                                    <span class="country-flag">🇸🇸</span>
+                                                    <span class="country-option-text">South Sudan (‫جنوب السودان‬‎)</span>
+                                                    <span class="country-option-code">+211</span>
+                                                </div>
+                                                <div class="country-option" data-code="+34" data-flag="🇪🇸" data-country-code="es">
+                                                    <span class="country-flag">🇪🇸</span>
+                                                    <span class="country-option-text">Spain (España)</span>
+                                                    <span class="country-option-code">+34</span>
+                                                </div>
+                                                <div class="country-option" data-code="+94" data-flag="🇱🇰" data-country-code="lk">
+                                                    <span class="country-flag">🇱🇰</span>
+                                                    <span class="country-option-text">Sri Lanka (ශ්‍රී ලංකාව)</span>
+                                                    <span class="country-option-code">+94</span>
+                                                </div>
+                                                <div class="country-option" data-code="+249" data-flag="🇸🇩" data-country-code="sd">
+                                                    <span class="country-flag">🇸🇩</span>
+                                                    <span class="country-option-text">Sudan (‫السودان‬‎)</span>
+                                                    <span class="country-option-code">+249</span>
+                                                </div>
+                                                <div class="country-option" data-code="+597" data-flag="🇸🇷" data-country-code="sr">
+                                                    <span class="country-flag">🇸🇷</span>
+                                                    <span class="country-option-text">Suriname</span>
+                                                    <span class="country-option-code">+597</span>
+                                                </div>
+                                                <div class="country-option" data-code="+47" data-flag="🇸🇯" data-country-code="sj">
+                                                    <span class="country-flag">🇸🇯</span>
+                                                    <span class="country-option-text">Svalbard and Jan Mayen</span>
+                                                    <span class="country-option-code">+47</span>
+                                                </div>
+                                                <div class="country-option" data-code="+268" data-flag="🇸🇿" data-country-code="sz">
+                                                    <span class="country-flag">🇸🇿</span>
+                                                    <span class="country-option-text">Swaziland</span>
+                                                    <span class="country-option-code">+268</span>
+                                                </div>
+                                                <div class="country-option" data-code="+46" data-flag="🇸🇪" data-country-code="se">
+                                                    <span class="country-flag">🇸🇪</span>
+                                                    <span class="country-option-text">Sweden (Sverige)</span>
+                                                    <span class="country-option-code">+46</span>
+                                                </div>
+                                                <div class="country-option" data-code="+41" data-flag="🇨🇭" data-country-code="ch">
+                                                    <span class="country-flag">🇨🇭</span>
+                                                    <span class="country-option-text">Switzerland (Schweiz)</span>
+                                                    <span class="country-option-code">+41</span>
+                                                </div>
+                                                <div class="country-option" data-code="+963" data-flag="🇸🇾" data-country-code="sy">
+                                                    <span class="country-flag">🇸🇾</span>
+                                                    <span class="country-option-text">Syria (‫سوريا‬‎)</span>
+                                                    <span class="country-option-code">+963</span>
+                                                </div>
+                                                <div class="country-option" data-code="+239" data-flag="🇸🇹" data-country-code="st">
+                                                    <span class="country-flag">🇸🇹</span>
+                                                    <span class="country-option-text">São Tomé and Príncipe (São Tomé e Príncipe)</span>
+                                                    <span class="country-option-code">+239</span>
+                                                </div>
+                                                <div class="country-option" data-code="+886" data-flag="🇹🇼" data-country-code="tw">
+                                                    <span class="country-flag">🇹🇼</span>
+                                                    <span class="country-option-text">Taiwan (台灣)</span>
+                                                    <span class="country-option-code">+886</span>
+                                                </div>
+                                                <div class="country-option" data-code="+992" data-flag="🇹🇯" data-country-code="tj">
+                                                    <span class="country-flag">🇹🇯</span>
+                                                    <span class="country-option-text">Tajikistan</span>
+                                                    <span class="country-option-code">+992</span>
+                                                </div>
+                                                <div class="country-option" data-code="+255" data-flag="🇹🇿" data-country-code="tz">
+                                                    <span class="country-flag">🇹🇿</span>
+                                                    <span class="country-option-text">Tanzania</span>
+                                                    <span class="country-option-code">+255</span>
+                                                </div>
+                                                <div class="country-option" data-code="+66" data-flag="🇹🇭" data-country-code="th">
+                                                    <span class="country-flag">🇹🇭</span>
+                                                    <span class="country-option-text">Thailand (ไทย)</span>
+                                                    <span class="country-option-code">+66</span>
+                                                </div>
+                                                <div class="country-option" data-code="+670" data-flag="🇹🇱" data-country-code="tl">
+                                                    <span class="country-flag">🇹🇱</span>
+                                                    <span class="country-option-text">Timor-Leste</span>
+                                                    <span class="country-option-code">+670</span>
+                                                </div>
+                                                <div class="country-option" data-code="+228" data-flag="🇹🇬" data-country-code="tg">
+                                                    <span class="country-flag">🇹🇬</span>
+                                                    <span class="country-option-text">Togo</span>
+                                                    <span class="country-option-code">+228</span>
+                                                </div>
+                                                <div class="country-option" data-code="+690" data-flag="🇹🇰" data-country-code="tk">
+                                                    <span class="country-flag">🇹🇰</span>
+                                                    <span class="country-option-text">Tokelau</span>
+                                                    <span class="country-option-code">+690</span>
+                                                </div>
+                                                <div class="country-option" data-code="+676" data-flag="🇹🇴" data-country-code="to">
+                                                    <span class="country-flag">🇹🇴</span>
+                                                    <span class="country-option-text">Tonga</span>
+                                                    <span class="country-option-code">+676</span>
+                                                </div>
+                                                <div class="country-option" data-code="+1" data-flag="🇹🇹" data-country-code="tt">
+                                                    <span class="country-flag">🇹🇹</span>
+                                                    <span class="country-option-text">Trinidad and Tobago</span>
+                                                    <span class="country-option-code">+1</span>
+                                                </div>
+                                                <div class="country-option" data-code="+216" data-flag="🇹🇳" data-country-code="tn">
+                                                    <span class="country-flag">🇹🇳</span>
+                                                    <span class="country-option-text">Tunisia (‫تونس‬‎)</span>
+                                                    <span class="country-option-code">+216</span>
+                                                </div>
+                                                <div class="country-option" data-code="+90" data-flag="🇹🇷" data-country-code="tr">
+                                                    <span class="country-flag">🇹🇷</span>
+                                                    <span class="country-option-text">Turkey (Türkiye)</span>
+                                                    <span class="country-option-code">+90</span>
+                                                </div>
+                                                <div class="country-option" data-code="+993" data-flag="🇹🇲" data-country-code="tm">
+                                                    <span class="country-flag">🇹🇲</span>
+                                                    <span class="country-option-text">Turkmenistan</span>
+                                                    <span class="country-option-code">+993</span>
+                                                </div>
+                                                <div class="country-option" data-code="+1" data-flag="🇹🇨" data-country-code="tc">
+                                                    <span class="country-flag">🇹🇨</span>
+                                                    <span class="country-option-text">Turks and Caicos Islands</span>
+                                                    <span class="country-option-code">+1</span>
+                                                </div>
+                                                <div class="country-option" data-code="+688" data-flag="🇹🇻" data-country-code="tv">
+                                                    <span class="country-flag">🇹🇻</span>
+                                                    <span class="country-option-text">Tuvalu</span>
+                                                    <span class="country-option-code">+688</span>
+                                                </div>
+                                                <div class="country-option" data-code="+1" data-flag="🇻🇮" data-country-code="vi">
+                                                    <span class="country-flag">🇻🇮</span>
+                                                    <span class="country-option-text">U.S. Virgin Islands</span>
+                                                    <span class="country-option-code">+1</span>
+                                                </div>
+                                                <div class="country-option" data-code="+256" data-flag="🇺🇬" data-country-code="ug">
+                                                    <span class="country-flag">🇺🇬</span>
+                                                    <span class="country-option-text">Uganda</span>
+                                                    <span class="country-option-code">+256</span>
+                                                </div>
+                                                <div class="country-option" data-code="+380" data-flag="🇺🇦" data-country-code="ua">
+                                                    <span class="country-flag">🇺🇦</span>
+                                                    <span class="country-option-text">Ukraine (Україна)</span>
+                                                    <span class="country-option-code">+380</span>
+                                                </div>
+                                                <div class="country-option" data-code="+971" data-flag="🇦🇪" data-country-code="ae">
+                                                    <span class="country-flag">🇦🇪</span>
+                                                    <span class="country-option-text">United Arab Emirates (‫الإمارات العربية المتحدة‬‎)</span>
+                                                    <span class="country-option-code">+971</span>
+                                                </div>
+                                                <div class="country-option" data-code="+598" data-flag="🇺🇾" data-country-code="uy">
+                                                    <span class="country-flag">🇺🇾</span>
+                                                    <span class="country-option-text">Uruguay</span>
+                                                    <span class="country-option-code">+598</span>
+                                                </div>
+                                                <div class="country-option" data-code="+998" data-flag="🇺🇿" data-country-code="uz">
+                                                    <span class="country-flag">🇺🇿</span>
+                                                    <span class="country-option-text">Uzbekistan (Oʻzbekiston)</span>
+                                                    <span class="country-option-code">+998</span>
+                                                </div>
+                                                <div class="country-option" data-code="+678" data-flag="🇻🇺" data-country-code="vu">
+                                                    <span class="country-flag">🇻🇺</span>
+                                                    <span class="country-option-text">Vanuatu</span>
+                                                    <span class="country-option-code">+678</span>
+                                                </div>
+                                                <div class="country-option" data-code="+39" data-flag="🇻🇦" data-country-code="va">
+                                                    <span class="country-flag">🇻🇦</span>
+                                                    <span class="country-option-text">Vatican City (Città del Vaticano)</span>
+                                                    <span class="country-option-code">+39</span>
+                                                </div>
+                                                <div class="country-option" data-code="+58" data-flag="🇻🇪" data-country-code="ve">
+                                                    <span class="country-flag">🇻🇪</span>
+                                                    <span class="country-option-text">Venezuela</span>
+                                                    <span class="country-option-code">+58</span>
+                                                </div>
+                                                <div class="country-option" data-code="+84" data-flag="🇻🇳" data-country-code="vn">
+                                                    <span class="country-flag">🇻🇳</span>
+                                                    <span class="country-option-text">Vietnam (Việt Nam)</span>
+                                                    <span class="country-option-code">+84</span>
+                                                </div>
+                                                <div class="country-option" data-code="+681" data-flag="🇼🇫" data-country-code="wf">
+                                                    <span class="country-flag">🇼🇫</span>
+                                                    <span class="country-option-text">Wallis and Futuna (Wallis-et-Futuna)</span>
+                                                    <span class="country-option-code">+681</span>
+                                                </div>
+                                                <div class="country-option" data-code="+212" data-flag="🇪🇭" data-country-code="eh">
+                                                    <span class="country-flag">🇪🇭</span>
+                                                    <span class="country-option-text">Western Sahara (‫الصحراء الغربية‬‎)</span>
+                                                    <span class="country-option-code">+212</span>
+                                                </div>
+                                                <div class="country-option" data-code="+967" data-flag="🇾🇪" data-country-code="ye">
+                                                    <span class="country-flag">🇾🇪</span>
+                                                    <span class="country-option-text">Yemen (‫اليمن‬‎)</span>
+                                                    <span class="country-option-code">+967</span>
+                                                </div>
+                                                <div class="country-option" data-code="+260" data-flag="🇿🇲" data-country-code="zm">
+                                                    <span class="country-flag">🇿🇲</span>
+                                                    <span class="country-option-text">Zambia</span>
+                                                    <span class="country-option-code">+260</span>
+                                                </div>
+                                                <div class="country-option" data-code="+263" data-flag="🇿🇼" data-country-code="zw">
+                                                    <span class="country-flag">🇿🇼</span>
+                                                    <span class="country-option-text">Zimbabwe</span>
+                                                    <span class="country-option-code">+263</span>
+                                                </div>
+                                                <div class="country-option" data-code="+358" data-flag="🇦🇽" data-country-code="ax">
+                                                    <span class="country-flag">🇦🇽</span>
+                                                    <span class="country-option-text">Åland Islands</span>
+                                                    <span class="country-option-code">+358</span>
+                                                </div>
+
+                                            </div>
+                                            <input type="hidden" name="country_code" id="heroCountryCodeValue" value="+44">
+                                        </div>
+                                        <input type="number" name="contact" id="contact" class="phone-number-input" placeholder="Phone Number*" required inputmode="numeric" pattern="[0-9]*">
+                                    </div>
+                                </div>
+                                <div class="form-group">
+                                    <textarea name="message" placeholder="Message"></textarea>
+                                </div>
+                                <div class="form-group checkbox-group">
+                                    <label class="checkbox-label">
+                                        <input type="checkbox" value="" id="contactCheck" required>
+                                        <span>I agree to the Terms and Conditions.</span>
+                                    </label>
+                                </div>
+                                <button type="submit" class="btn-primary primary-btn1">
+                                    <span>Submit Here</span>
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="pagination-area">
+            <div class="swiper-pagination1"></div>
+        </div>
+    </section>
+
+    <!-- Investment Portfolio Section -->
+    <section class="investment-section home2-about-section">
+        <div class="container">
+            <div class="about-wrapper">
+                <div class="about-row">
+                    <div class="about-img-wrapper">
+                        <div class="about-img fade-in-up">
+                            <img src="./images/1d897e4e2480af5ec135191eab1d96cb.jpg" alt="Art Vault Studio">
+                        </div>
+                    </div>
+                    <div class="about-content-wrapper">
+                        <div class="about-content fade-in-up">
+                            <h3>Build Generational Wealth with the Exclusive Art Investment Portfolio</h3>
+                            <p>Discover where creativity and capital converge with Art Vault Studio. Exclusive access to curated contemporary art that redefines the art experience.</p>
+                            <div class="feature-list-and-btn-area">
+                                <ul class="feature-list">
+                                    <li>
+                                        <svg width="12" height="12" viewBox="0 0 12 12" xmlns="http://www.w3.org/2000/svg">
+                                            <path d="M1 6.5L5 10.5L11 1.5" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor" fill="none"/>
+                                        </svg>
+                                        Physical Gallery in Central London
+                                    </li>
+                                    <li>
+                                        <svg width="12" height="12" viewBox="0 0 12 12" xmlns="http://www.w3.org/2000/svg">
+                                            <path d="M1 6.5L5 10.5L11 1.5" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor" fill="none"/>
+                                        </svg>
+                                        Risk Management Scheme
+                                    </li>
+                                    <li>
+                                        <svg width="12" height="12" viewBox="0 0 12 12" xmlns="http://www.w3.org/2000/svg">
+                                            <path d="M1 6.5L5 10.5L11 1.5" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor" fill="none"/>
+                                        </svg>
+                                        Start to Finish Mentoring
+                                    </li>
+                                    <li>
+                                        <svg width="12" height="12" viewBox="0 0 12 12" xmlns="http://www.w3.org/2000/svg">
+                                            <path d="M1 6.5L5 10.5L11 1.5" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor" fill="none"/>
+                                        </svg>
+                                        Exclusive Artist & Art Advisors
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Art Vault Studio Section -->
+    <section class="why-section">
+        <!-- Banner Section with Title Overlay -->
+        <div class="why-banner">
+            <img src="./images/artistic-banner-img.jpg.jpeg" alt="Art Vault Studio Banner" class="why-banner-img">
+            <div class="why-banner-overlay">
+                <h2 class="why-banner-title fade-in-up">Why Art Vault Studio?</h2>
+            </div>
+        </div>
+        
+        <!-- Content Section -->
+        <div class="why-content-section">
+            <div class="container">
+                <div class="why-content-wrapper">
+                    <div class="why-content-row">
+                        <div class="why-content-img-wrapper">
+                            <div class="why-content-img fade-in-up">
+                                <img src="./images/artistic-img.jpg.jpeg" alt="Art Vault Studio">
+                            </div>
+                        </div>
+                        <div class="why-content-text-wrapper">
+                            <div class="why-content-text fade-in-up">
+                                <p>At Art Vault Studio, we blend passion and expertise to provide unparalleled access to the art world. Our seasoned advisors ensure your portfolio aligns with your goals. We represent both emerging and established artists, offering unique opportunities to invest in one-of-a-kind pieces for your collection.</p>
+                                <div class="why-features-list">
+                                    <ul class="feature-list">
+                                        <li>
+                                            <svg width="12" height="12" viewBox="0 0 12 12" xmlns="http://www.w3.org/2000/svg">
+                                                <path d="M1 6.5L5 10.5L11 1.5" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor" fill="none"/>
+                                            </svg>
+                                            Exclusive Artist Partnerships
+                                        </li>
+                                        <li>
+                                            <svg width="12" height="12" viewBox="0 0 12 12" xmlns="http://www.w3.org/2000/svg">
+                                                <path d="M1 6.5L5 10.5L11 1.5" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor" fill="none"/>
+                                            </svg>
+                                            Dedicated Art Advisors
+                                        </li>
+                                        <li>
+                                            <svg width="12" height="12" viewBox="0 0 12 12" xmlns="http://www.w3.org/2000/svg">
+                                                <path d="M1 6.5L5 10.5L11 1.5" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor" fill="none"/>
+                                            </svg>
+                                            Transparent Purchase Process
+                                        </li>
+                                        <li>
+                                            <svg width="12" height="12" viewBox="0 0 12 12" xmlns="http://www.w3.org/2000/svg">
+                                                <path d="M1 6.5L5 10.5L11 1.5" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor" fill="none"/>
+                                            </svg>
+                                            Connection with Global Art Network
+                                        </li>
+                                    </ul>
+                                </div>
+                                <div class="why-cta-button">
+                                    <a href="#top" class="btn-primary scroll-to-top">Get a FREE Consultation</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Collections Section -->
+    <section class="collections-section">
+        <div class="container">
+            <h2 class="section-title fade-in-up">Our Collections</h2>
+            <p class="collections-description fade-in-up">We specialise in guiding high-net-worth individuals through the intricate world of art investment. From sourcing exclusive artworks to offering detailed market analysis, we provide a comprehensive service that supports both novice collectors and seasoned investors. Our approach ensures your investments are handled with the highest level of integrity and care.</p>
+            <div class="artists-grid">
+                <div class="artist-card fade-in-up">
+                    <div class="artist-image">
+                        <img src="./images/banksy.jpg.jpeg" alt="Banksy">
+                        <div class="artist-name-overlay">
+                            <h3>Banksy</h3>
+                        </div>
+                    </div>
+                </div>
+                <div class="artist-card fade-in-up">
+                    <div class="artist-image">
+                        <img src="./images/connor-brothers.jpg.jpeg" alt="The Connor Brothers">
+                        <div class="artist-name-overlay">
+                            <h3>The Connor Brothers</h3>
+                        </div>
+                    </div>
+                </div>
+                <div class="artist-card fade-in-up">
+                    <div class="artist-image">
+                        <img src="./images/damien-hurst.jpg.jpeg" alt="Damien Hurst">
+                        <div class="artist-name-overlay">
+                            <h3>Damien Hurst</h3>
+                        </div>
+                    </div>
+                </div>
+                <div class="artist-card fade-in-up">
+                    <div class="artist-image">
+                        <img src="./images/david-hockney_2.jpeg" alt="David Hockney">
+                        <div class="artist-name-overlay">
+                            <h3>David Hockney</h3>
+                        </div>
+                    </div>
+                </div>
+                <div class="artist-card fade-in-up">
+                    <div class="artist-image">
+                        <img src="./images/david-shrigley_2.jpeg" alt="David Shrigley">
+                        <div class="artist-name-overlay">
+                            <h3>David Shrigley</h3>
+                        </div>
+                    </div>
+                </div>
+                <div class="artist-card fade-in-up">
+                    <div class="artist-image">
+                        <img src="./images/george-condo_2.jpg" alt="George Condo">
+                        <div class="artist-name-overlay">
+                            <h3>George Condo</h3>
+                        </div>
+                    </div>
+                </div>
+                <div class="artist-card fade-in-up">
+                    <div class="artist-image">
+                        <img src="./images/harland-miller.jpg.jpeg" alt="Harland Miller">
+                        <div class="artist-name-overlay">
+                            <h3>Harland Miller</h3>
+                        </div>
+                    </div>
+                </div>
+                <div class="artist-card fade-in-up">
+                    <div class="artist-image">
+                        <img src="./images/invader.jpg.jpeg" alt="Invader">
+                        <div class="artist-name-overlay">
+                            <h3>Invader</h3>
+                        </div>
+                    </div>
+                </div>
+                <div class="artist-card fade-in-up">
+                    <div class="artist-image">
+                        <img src="./images/michael-godard.jpeg" alt="Michael Godard">
+                        <div class="artist-name-overlay">
+                            <h3>Michael Godard</h3>
+                        </div>
+                    </div>
+                </div>
+                <div class="artist-card fade-in-up">
+                    <div class="artist-image">
+                        <img src="./images/mr-brainwash.jpg.jpeg" alt="MR Brainwash">
+                        <div class="artist-name-overlay">
+                            <h3>MR Brainwash</h3>
+                        </div>
+                    </div>
+                </div>
+                <div class="artist-card fade-in-up">
+                    <div class="artist-image">
+                        <img src="./images/stik.jpg.jpeg" alt="Stik">
+                        <div class="artist-name-overlay">
+                            <h3>Stik</h3>
+                        </div>
+                    </div>
+                </div>
+                <div class="artist-card fade-in-up">
+                    <div class="artist-image">
+                        <img src="./images/yayoi-kusama.jpg.jpeg" alt="Yayoi Kusama">
+                        <div class="artist-name-overlay">
+                            <h3>Yayoi Kusama</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Buy Art Section -->
+    <section class="why-buy-section">
+        <div class="container">
+            <div class="why-buy-row">
+                <div class="why-buy-image-wrapper fade-in-up">
+                    <img src="./images/feature-img.png" alt="Why Buy Art" class="why-buy-image">
+                </div>
+                <div class="why-buy-content-wrapper fade-in-up">
+                    <h2 class="why-buy-title">Why Buy Art?</h2>
+                    <p class="why-buy-intro">Art investment was once seen as exclusive to those with significant disposable income, but this view is rapidly changing. Whether you're a seasoned collector or new to the art world, adding art to your portfolio is a smart choice.</p>
+                    <div class="why-buy-grid">
+                        <div class="why-buy-point">
+                            <div class="why-buy-point-icon">→</div>
+                            <div class="why-buy-point-content">
+                                <h4>Lasting Value</h4>
+                                <p>Art investment is now accessible to everyone, from beginners to seasoned collectors.</p>
+                            </div>
+                        </div>
+                        <div class="why-buy-point">
+                            <div class="why-buy-point-icon">→</div>
+                            <div class="why-buy-point-content">
+                                <h4>Proven Returns</h4>
+                                <p>Historical data shows consistent returns on art investments, offering a secure and profitable option.</p>
+                            </div>
+                        </div>
+                        <div class="why-buy-point">
+                            <div class="why-buy-point-icon">→</div>
+                            <div class="why-buy-point-content">
+                                <h4>SWAG Assets</h4>
+                                <p>Art like silver, wine, and gold grows in value and protects against inflation.</p>
+                            </div>
+                        </div>
+                        <div class="why-buy-cta">
+                            <a href="#top" class="btn-primary scroll-to-top">Explore Our Collections</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Artists Section -->
+    <section class="artists-section">
+        <div class="container">
+            <h2 class="section-title fade-in-up">Our Artists</h2>
+            <div class="artists-grid">
+                <div class="artist-card fade-in-up">
+                    <div class="artist-image">
+                        <img src="./images/banksy.jpeg" alt="Banksy">
+                        <div class="artist-name-overlay">
+                            <h3>Banksy</h3>
+                        </div>
+                    </div>
+                </div>
+                <div class="artist-card fade-in-up">
+                    <div class="artist-image">
+                        <img src="./images/damien-hurst.jpeg" alt="Damien Hurst">
+                        <div class="artist-name-overlay">
+                            <h3>Damien Hurst</h3>
+                        </div>
+                    </div>
+                </div>
+                <div class="artist-card fade-in-up">
+                    <div class="artist-image">
+                        <img src="./images/david-hockney.jpeg" alt="David Hockney">
+                        <div class="artist-name-overlay">
+                            <h3>David Hockney</h3>
+                        </div>
+                    </div>
+                </div>
+                <div class="artist-card fade-in-up">
+                    <div class="artist-image">
+                        <img src="./images/david-shrigley.jpeg" alt="David Shrigley">
+                        <div class="artist-name-overlay">
+                            <h3>David Shrigley</h3>
+                        </div>
+                    </div>
+                </div>
+                <div class="artist-card fade-in-up">
+                    <div class="artist-image">
+                        <img src="./images/george-condo.jpg" alt="George Condo">
+                        <div class="artist-name-overlay">
+                            <h3>George Condo</h3>
+                        </div>
+                    </div>
+                </div>
+                <div class="artist-card fade-in-up">
+                    <div class="artist-image">
+                        <img src="./images/harland-miller.jpeg" alt="Harland Miller">
+                        <div class="artist-name-overlay">
+                            <h3>Harland Miller</h3>
+                        </div>
+                    </div>
+                </div>
+                <div class="artist-card fade-in-up">
+                    <div class="artist-image">
+                        <img src="./images/invader.jpeg" alt="Invader">
+                        <div class="artist-name-overlay">
+                            <h3>Invader</h3>
+                        </div>
+                    </div>
+                </div>
+                <div class="artist-card fade-in-up">
+                    <div class="artist-image">
+                        <img src="./images/michael-godard.jpeg" alt="Michael Godard">
+                        <div class="artist-name-overlay">
+                            <h3>Michael Godard</h3>
+                        </div>
+                    </div>
+                </div>
+                <div class="artist-card fade-in-up">
+                    <div class="artist-image">
+                        <img src="./images/mr-brainwash.jpeg" alt="MR Brainwash">
+                        <div class="artist-name-overlay">
+                            <h3>MR Brainwash</h3>
+                        </div>
+                    </div>
+                </div>
+                <div class="artist-card fade-in-up">
+                    <div class="artist-image">
+                        <img src="./images/stik.jpeg" alt="Stik">
+                        <div class="artist-name-overlay">
+                            <h3>Stik</h3>
+                        </div>
+                    </div>
+                </div>
+                <div class="artist-card fade-in-up">
+                    <div class="artist-image">
+                        <img src="./images/the-connor-brothers.jpeg" alt="The Connor Brothers">
+                        <div class="artist-name-overlay">
+                            <h3>The Connor Brothers</h3>
+                        </div>
+                    </div>
+                </div>
+                <div class="artist-card fade-in-up">
+                    <div class="artist-image">
+                        <img src="./images/yayoi-kusama.jpeg" alt="Yayoi Kusama">
+                        <div class="artist-name-overlay">
+                            <h3>Yayoi Kusama</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section class="how-it-works-section">
+        <div class="container">
+            <h2 class="section-title fade-in-up">How It Works</h2>
+            <div class="how-it-works-row">
+                <div class="how-it-works-image-wrapper fade-in-up">
+                    <img src="./images/testimonial-img.jpg.jpeg" alt="How It Works" class="how-it-works-image">
+                </div>
+                <div class="how-it-works-content-wrapper fade-in-up">
+                    <div class="how-it-works-carousel">
+                        <div class="how-it-works-cards-container">
+                            <div class="how-it-works-card active">
+                                <h3>Fill in the form</h3>
+                                <p>Share your details through our easy contact form.</p>
+                                <a href="#top" class="btn-primary scroll-to-top">Schedule Your FREE Consultation</a>
+                            </div>
+                            <div class="how-it-works-card">
+                                <h3>Let's Talk</h3>
+                                <p>Receive tailored advice on art portfolios that suit your goals.</p>
+                                <a href="#top" class="btn-primary scroll-to-top">Schedule Your FREE Consultation</a>
+                            </div>
+                            <div class="how-it-works-card">
+                                <h3>Invest Now</h3>
+                                <p>Receive tailored recommendations and start building your art portfolio.</p>
+                                <a href="#top" class="btn-primary scroll-to-top">Schedule Your FREE Consultation</a>
+                            </div>
+                        </div>
+                        <div class="how-it-works-indicators">
+                            <span class="indicator active" data-slide="0"></span>
+                            <span class="indicator" data-slide="1"></span>
+                            <span class="indicator" data-slide="2"></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA Section -->
+    <section class="final-cta-section">
+        <div class="container">
+            <div class="final-cta-row">
+                <div class="final-cta-content-wrapper fade-in-up">
+                    <h2 class="final-cta-title">Ready to Discover the High Returns of Blue-Chip Art?</h2>
+                    <p class="final-cta-description">Connect with our experts to gain valuable insights into art investment. Elevate your portfolio with wise art acquisitions.</p>
+                    <div class="final-cta-button">
+                        <a href="#top" class="btn-primary scroll-to-top">Schedule Your FREE Meeting</a>
+                    </div>
+                </div>
+                <div class="final-cta-image-wrapper fade-in-up">
+                    <img src="./images/banner-img.png" alt="Art Collection" class="final-cta-image">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">Art Vault Studio</div>
+                    <p>Art Vault Studio — where creativity and capital converge. We offer a secure platform for art investments, helping you enhance both your portfolio and your appreciation for fine art.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Menu</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Us</h4>
+                    <ul>
+                        <li>20–22, Wenlock Road, London, England, N1 7GU</li>
+                        <li><a href="tel:02034807043">0203 480 7043</a></li>
+                        <li><a href="mailto:info@artvaultstudio.co.uk">info@artvaultstudio.co.uk</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; Art Vault Studio. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="terms.html">Terms & Conditions</a>
+                    <span>|</span>
+                    <a href="privacy.html">Privacy Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
